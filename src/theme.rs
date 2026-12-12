@@ -116,6 +116,13 @@ pub fn over_window_buttons(p: egui::Pos2) -> bool {
     cfg!(target_os = "macos") && p.x >= 0.0 && p.x < 80.0 && p.y >= 0.0 && p.y < TITLEBAR
 }
 
+/// Whether `p` (window points) is in the band of the main window's invisible
+/// title bar, where pressing and dragging moves the window: the pointer
+/// there is the plain arrow and pressing does not draw.
+pub fn over_title_bar(p: egui::Pos2) -> bool {
+    cfg!(target_os = "macos") && p.y >= 0.0 && p.y < TITLEBAR
+}
+
 /// Whether the main window is see-through, with the desktop showing blurred
 /// behind it (macOS vibrancy). Without it the aurora is painted opaque.
 static VIBRANT: AtomicBool = AtomicBool::new(false);
