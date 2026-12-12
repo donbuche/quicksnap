@@ -4,6 +4,11 @@ All notable changes to QuickSnap. Versions follow [Semantic Versioning](https://
 
 ## [Unreleased]
 
+### Fixed
+- Editor: along the whole top edge of the window (where the hidden title bar is) the
+  pointer is the normal arrow, not the drawing crosshair, and pressing there only moves
+  the window: it no longer draws, selects or plays the click sound
+
 ## [1.0.0] - 2026-11-27
 
 ### Added
