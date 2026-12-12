@@ -4,6 +4,13 @@ All notable changes to QuickSnap. Versions follow [Semantic Versioning](https://
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-12
+
+### Fixed
+- Editor: along the whole top edge of the window (where the hidden title bar is) the
+  pointer is the normal arrow, not the drawing crosshair, and pressing there only moves
+  the window: it no longer draws, selects or plays the click sound
+
 ## [1.0.0] - 2026-11-27
 
 ### Added
@@ -158,7 +165,8 @@ No changes in the app itself; this version is about how it is released.
 First version: area, frozen-area, full-screen and delayed captures, screen recording,
 annotation editor, menu-bar app, global hotkeys and an English/Spanish/Catalan interface.
 
-[Unreleased]: https://github.com/donbuche/quicksnap/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/donbuche/quicksnap/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/donbuche/quicksnap/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/donbuche/quicksnap/compare/v0.5.2...v1.0.0
 [0.5.2]: https://github.com/donbuche/quicksnap/compare/v0.5.1...v0.5.2
 [0.5.1]: https://github.com/donbuche/quicksnap/compare/v0.5.0...v0.5.1

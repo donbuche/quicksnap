@@ -1138,6 +1138,15 @@ impl Editor {
         let tsize = s.editor_text_size;
         let tstyle = s.editor_text_style;
 
+        // the band of the invisible title bar moves the window, as the
+        // red-yellow-green buttons do there: the plain arrow and no drawing,
+        // unless something begun on the picture is being dragged into it
+        let busy = self.drag_start.is_some() || self.reshaping.is_some() || self.moving || self.crop_dragging;
+        if !busy && resp.hover_pos().is_some_and(theme::over_title_bar) {
+            ctx.set_cursor_icon(egui::CursorIcon::Default);
+            return;
+        }
+
         if let Some(hp) = resp.hover_pos() {
             let over = self.hit_test(to_img(hp), scale, font);
             let handle = match &self.reshaping {
